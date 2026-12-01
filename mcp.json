@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "xainvault": {
+      "url": "https://xainvault.com/mcp",
+      "headers": {
+        "X-API-Key": "${XAINVAULT_API_KEY}"
+      }
+    }
+  }
+}
