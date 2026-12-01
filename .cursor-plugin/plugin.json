@@ -1,0 +1,24 @@
+{
+  "name": "xainvault",
+  "description": "Connect Cursor to Xainvault: your team's approved AI skills, scanned and human-approved, delivered over MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Xainvault"
+  },
+  "homepage": "https://xainvault.com",
+  "repository": "https://github.com/xainvault/xainvault-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "skills", "governance", "security"],
+  "logo": "assets/xainvault-icon.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "XAINVAULT_API_KEY": {
+        "type": "string",
+        "title": "Xainvault access key",
+        "description": "Access key created in Xainvault under Connections → Access key. Sent in the X-API-Key header. See https://xainvault.com/docs/connect-agents"
+      }
+    },
+    "required": ["XAINVAULT_API_KEY"]
+  }
+}

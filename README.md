@@ -245,6 +245,35 @@ Save the file, then open **Settings → Customizations** and refresh MCP servers
 See Google's
 [Antigravity getting-started codelab](https://codelabs.developers.google.com/getting-started-google-antigravity).
 
+## Cursor plugin
+
+This repository is also a Cursor plugin. The manifest is
+[`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) and the MCP
+configuration is [`mcp.json`](mcp.json), which points Cursor at the remote
+server over streamable HTTP:
+
+```json
+{
+  "mcpServers": {
+    "xainvault": {
+      "url": "https://xainvault.com/mcp",
+      "headers": {
+        "X-API-Key": "${XAINVAULT_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+`${XAINVAULT_API_KEY}` is a plugin variable, not a key. After installing the
+plugin, set its value in the Cursor dashboard under **Plugins → Configure** with an access key created
+in Xainvault under **Connections → Access key**. Never commit a real key.
+
+Cursor also discovers the example skills in [`skills/`](skills/) as part of the
+plugin. If you prefer the manual setup without the plugin, use the
+[Cursor](#cursor) snippet above. Xainvault also supports OAuth; see
+[Connect agents](https://xainvault.com/docs/connect-agents) for every option.
+
 ## What agents can do
 
 Through MCP, connected agents can discover the skills and collections they are
